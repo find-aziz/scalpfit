@@ -1,0 +1,15 @@
+{
+  "name": "Ridgework — Scalp Training",
+  "short_name": "Ridgework",
+  "description": "A three-zone scalp massage coach that tracks your rotation for you.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#161211",
+  "theme_color": "#161211",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
